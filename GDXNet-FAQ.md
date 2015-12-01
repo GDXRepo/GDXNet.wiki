@@ -1,4 +1,4 @@
-## What's the purpose of your library? Why I may be interested in using it?
+## What's the purpose of your library?
 
 GDXNet provides you the convenient way to interact with network via different protocols such as REST, sockets and web-sockets through common interface via special adapters. You can organize your application's network core with similar structure such as if you use only one of these protocols.
 
